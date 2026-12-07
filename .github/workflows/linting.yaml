@@ -4,6 +4,6 @@ on: [pull_request]
 
 jobs:
   lint:
-    uses: wittdennis/pipelines/.github/workflows/go-lint.yaml@d82d26bcdaa619db8b6465528aa6caed6c62bd98 # 2.0.78
+    uses: wittdennis/pipelines/.github/workflows/go-lint.yaml@a54c2c1053e43ad2d64acad1e8ce48d560d6a571 # 2.0.79
     with:
       go-version: "1.27.4" # renovate: datasource=github-tags depName=golang/go extractVersion=^go(?<version>.*)$ versioning=semver
