@@ -1,6 +1,6 @@
 module github.com/wittdennis/ts3exporter
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/multiplay/go-ts3 v1.3.0
