@@ -6,4 +6,4 @@ jobs:
   lint:
     uses: wittdennis/pipelines/.github/workflows/go-lint.yaml@f18319cd9d705b1d841eab6e5750c2ecd959a902 # 2.0.80
     with:
-      go-version: "1.27.4" # renovate: datasource=github-tags depName=golang/go extractVersion=^go(?<version>.*)$ versioning=semver
+      go-version: "1.27.5" # renovate: datasource=github-tags depName=golang/go extractVersion=^go(?<version>.*)$ versioning=semver
