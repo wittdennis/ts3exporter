@@ -27,6 +27,14 @@ All notable changes to this project will be documented in this file. See [conven
 - **(fix)** add new packet loss to test input - ([8ed6021](https://github.com/wittdennis/ts3exporter/commit/8ed60213d997ececfc573d0d6ea5dd788fdee73a)) - Dennis Witt
 
 - - -
+## [1.3.14](https://github.com/wittdennis/ts3exporter/compare/4b3bae69aa6994b4e8fc11fc0ac1533e22a7bc4f..1.3.14) - 2026-12-16
+#### Bug Fixes
+- (**deps**) update alpine docker tag to v3.25.1 - ([31cb02a](https://github.com/wittdennis/ts3exporter/commit/31cb02a76c2e180ab40cd0bfb700a2aa259260c0)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.82 - ([2ccb64b](https://github.com/wittdennis/ts3exporter/commit/2ccb64b9b9231bbd4bf4a8bfb079fe353a397018)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.81 - ([4b3bae6](https://github.com/wittdennis/ts3exporter/commit/4b3bae69aa6994b4e8fc11fc0ac1533e22a7bc4f)) - wittdennis-renovate[bot]
+
+- - -
+
 ## [1.3.13](https://github.com/wittdennis/ts3exporter/compare/247f37b87a9bd81b87a4c80e3f7d774e7419506d..1.3.13) - 2026-12-10
 #### Bug Fixes
 - (**deps**) update go to v1.27.5 - ([a09e685](https://github.com/wittdennis/ts3exporter/commit/a09e6850cd19c38b9b29fccb31c3e8ddae724e81)) - wittdennis-renovate[bot]
